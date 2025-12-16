@@ -1,0 +1,116 @@
+.cerc[data-v-f3df1cfc] {
+    border-radius: 50%
+}
+
+.cerc2[data-v-f3df1cfc],
+.cerc[data-v-f3df1cfc] {
+    width: 15px;
+    height: 15px;
+    position: absolute;
+    top: 0;
+    right: 0
+}
+
+.cerc2[data-v-f3df1cfc] {
+    background: transparent;
+    border: 7px solid;
+    border-radius: 50%;
+    transition: all ease-in-out;
+    animation: scal-data-v-f3df1cfc 1.5s infinite
+}
+
+@keyframes scal-data-v-f3df1cfc {
+    0% {
+        opacity: 1;
+        transform: scale(1)
+    }
+    50% {
+        opacity: 0;
+        transform: scale(3)
+    }
+    to {
+        opacity: 0;
+        transform: scale(1)
+    }
+}
+
+.v-data-table__wrapper .v-data-table__mobile-row {
+    min-height: unset !important
+}
+
+.bg-list {
+    position: absolute;
+    opacity: .08;
+    height: 100%;
+    border-radius: 10px
+}
+
+.date-list {
+    background: #fff;
+    color: #333;
+    top: -8px;
+    left: 4px
+}
+
+.bor,
+.date-list {
+    position: absolute
+}
+
+.bor {
+    right: -1px;
+    min-width: 7px;
+    min-height: 105%;
+    border-radius: 0 10px 10px 0
+}
+
+.searchBtn {
+    transform: translateY(37px) translateX(20px);
+    z-index: 1
+}
+
+.v-autocomplete.v-input>.v-input__control>.v-input__slot {
+    cursor: text
+}
+
+.v-autocomplete input {
+    align-self: center
+}
+
+.v-autocomplete.v-select.v-input--is-focused input {
+    min-width: 64px
+}
+
+.v-autocomplete:not(.v-input--is-focused).v-select--chips input {
+    max-height: 0;
+    padding: 0
+}
+
+.v-autocomplete--is-selecting-index input {
+    opacity: 0
+}
+
+.v-autocomplete.v-text-field--enclosed:not(.v-text-field--solo):not(.v-text-field--single-line):not(.v-text-field--outlined) .v-select__slot>input {
+    margin-top: 24px
+}
+
+.v-autocomplete.v-text-field--enclosed:not(.v-text-field--solo):not(.v-text-field--single-line):not(.v-text-field--outlined).v-input--dense .v-select__slot>input {
+    margin-top: 20px
+}
+
+.v-autocomplete:not(.v-input--is-disabled).v-select.v-text-field input {
+    pointer-events: inherit
+}
+
+.v-autocomplete__content.v-menu__content,
+.v-autocomplete__content.v-menu__content .v-card {
+    border-radius: 0
+}
+
+.v-input--checkbox.v-input--indeterminate.v-input--is-disabled {
+    opacity: .6
+}
+
+.v-input--checkbox.v-input--dense {
+    margin-top: 4px
+}

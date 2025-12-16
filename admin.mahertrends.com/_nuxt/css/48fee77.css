@@ -1,0 +1,111 @@
+.cerc[data-v-f3df1cfc] {
+    border-radius: 50%
+}
+
+.cerc2[data-v-f3df1cfc],
+.cerc[data-v-f3df1cfc] {
+    width: 15px;
+    height: 15px;
+    position: absolute;
+    top: 0;
+    right: 0
+}
+
+.cerc2[data-v-f3df1cfc] {
+    background: transparent;
+    border: 7px solid;
+    border-radius: 50%;
+    transition: all ease-in-out;
+    animation: scal-data-v-f3df1cfc 1.5s infinite
+}
+
+@keyframes scal-data-v-f3df1cfc {
+    0% {
+        opacity: 1;
+        transform: scale(1)
+    }
+    50% {
+        opacity: 0;
+        transform: scale(3)
+    }
+    to {
+        opacity: 0;
+        transform: scale(1)
+    }
+}
+
+.base-card[data-v-fbce7dce] {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    border-right: 3px solid var(--v-primary-base);
+    transition: all .35s ease
+}
+
+.card-icon[data-v-fbce7dce] {
+    position: absolute;
+    top: 10px;
+    left: 8px;
+    opacity: .3;
+    transition: transform .4s ease, opacity .3s ease
+}
+
+.card-alert[data-v-fbce7dce] {
+    position: absolute !important;
+    top: 8px;
+    right: 8px
+}
+
+.base-card.is-hover[data-v-fbce7dce] {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .25)
+}
+
+.base-card[data-v-fbce7dce]:after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(120deg, hsla(0, 0%, 100%, .05), hsla(0, 0%, 100%, .25) 40%, hsla(0, 0%, 100%, .05) 80%);
+    opacity: 0;
+    transition: opacity .4s ease
+}
+
+.base-card.is-hover[data-v-fbce7dce]:after {
+    opacity: 1;
+    animation: shine-data-v-fbce7dce 1.3s ease forwards
+}
+
+@keyframes shine-data-v-fbce7dce {
+    0% {
+        transform: translateX(-100%)
+    }
+    to {
+        transform: translateX(100%)
+    }
+}
+
+.base-card.is-hover .card-icon[data-v-fbce7dce] {
+    opacity: .5;
+    transform: scale(1.15)
+}
+
+.display-text[data-v-7ceacf92] {
+    min-height: 50px;
+    font-size: 24px;
+    font-weight: 700;
+    direction: rtl
+}
+
+.letter-btn[data-v-7ceacf92] {
+    font-size: 20px;
+    font-weight: 700
+}
+
+.lock {
+    position: fixed;
+    top: 0;
+    left: 0
+}
